@@ -1,0 +1,2 @@
+Model,Val_MAE,Val_RMSE,Val_R2,Test_MAE,Test_RMSE,Test_R2
+LightGBM,3.1253,8.7261,0.9764,3.2269,9.3145,0.9738

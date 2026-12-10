@@ -1,0 +1,2 @@
+Model,Val_MAE,Val_RMSE,Val_R2,Test_MAE,Test_RMSE,Test_R2
+AdaBoost,4.0092,11.2376,0.9609,4.2025,11.8941,0.9573
