@@ -1,11 +1,11 @@
 {
   "best_params": {
-    "max_depth": 10,
-    "learning_rate": 0.05,
-    "min_child_weight": 200,
-    "subsample": 0.8,
     "colsample_bytree": 0.8,
-    "reg_lambda": 10.0
+    "learning_rate": 0.05,
+    "max_depth": 10,
+    "min_child_weight": 50,
+    "reg_lambda": 5.0,
+    "subsample": 0.8
   },
-  "n_estimators": 829
+  "n_estimators": 600
 }

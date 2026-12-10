@@ -1,6 +1,0 @@
-{
-  "max_depth": 6,
-  "n_estimators": 75,
-  "learning_rate": 0.05,
-  "loss": "linear"
-}
