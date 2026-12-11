@@ -1,3 +1,9 @@
 /data/raw/
 /data/spatial
 /data/processed/
+
+/reports/phase-*/*
+!/reports/phase-*/report.pdf
+
+/reports/results/training_artifacts/*/*.parquet
+/reports/results/training_artifacts/*/*_logs.csv
