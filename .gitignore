@@ -2,7 +2,7 @@
 /data/spatial
 /data/processed/
 
-/reports/phase-*/*
+/reports/phase-*/**
 !/reports/phase-*/report.pdf
 
 /reports/results/training_artifacts/*/*.parquet
