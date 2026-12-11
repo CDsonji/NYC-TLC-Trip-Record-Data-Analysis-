@@ -1,0 +1,12 @@
+{
+  "best_params": {
+    "hidden_size": 256,
+    "num_layers": 1,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "best_epoch": 12,
+  "seq_len": 24,
+  "device": "cuda"
+}

@@ -1,0 +1,2 @@
+Model,Val_MAE,Val_RMSE,Val_R2,Test_MAE,Test_RMSE,Test_R2
+MLPRegressor,3.6861,9.8176,0.9701,4.1162,10.5429,0.9665
