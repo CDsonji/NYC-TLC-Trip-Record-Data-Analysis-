@@ -1,0 +1,3 @@
+Method,Nominal_Coverage,N,PICP,MPIW,Median_Width
+Global Split Conformal,0.9,580704,0.8952,10.1129,8.6305
+Borough-Stratified Conformal,0.9,580704,0.8938,11.5215,4.3875
